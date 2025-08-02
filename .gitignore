@@ -1,0 +1,60 @@
+# Bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtualenv
+.venv/
+venv/
+env/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Python environment
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter Notebooks (optional)
+*.ipynb_checkpoints
+
+# Database (optional, jika pakai SQLite atau lokal Postgres dump)
+*.db
+*.sqlite3
+*.sql
+
+# Docker
+*.pid
+*.tar
+docker-compose.override.yml
+.env
+.env.*
+
+# Coverage / Testing
+htmlcov/
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+coverage.xml
+
+# MinIO uploads (jika lokal simpanan)
+pdf-files/
+
+# __temp__/temp output (kalau ada temp folder upload file)
+temp/
+tmp/
